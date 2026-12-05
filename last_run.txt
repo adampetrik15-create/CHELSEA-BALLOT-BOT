@@ -1,8 +1,7 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 113411 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 135035 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 116032 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 105408 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 119457 znakov, clankov s ticket info: 1
-[web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-ipswich-town-and-crystal-palace-away: bez 'application window'
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 112156 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 134048 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 114660 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 104079 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 118387 znakov, clankov s ticket info: 0
 [X] nie je nastaveny ani X_BEARER_TOKEN ani RSS_FEED_URL - tweety sa necitaju
 clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie

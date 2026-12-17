@@ -1,8 +1,7 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 106666 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128563 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 109549 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99129 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 112880 znakov, clankov s ticket info: 1
-[web] https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-united-at-home: otvara 2026-12-21 12:00:00+00:00, zatvara 2026-12-24 12:00:00+00:00, supper Aston Villa, cat Cat C, body None
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107866 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 129921 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 110861 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 100535 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 114492 znakov, clankov s ticket info: 0
 [X] nie je nastaveny ani X_BEARER_TOKEN ani RSS_FEED_URL - tweety sa necitaju
-clankov s oknom: 1, novych tweetov: 0, na odoslanie: 0, daily radar: nie
+clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie

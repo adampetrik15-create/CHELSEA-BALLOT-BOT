@@ -1,8 +1,7 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107200 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128598 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 109538 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99367 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 113165 znakov, clankov s ticket info: 1
-[web] https://www.chelseafc.com/en/news/article/womens-fa-cup-ticket-news-west-ham-at-home: bez 'application window'
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107237 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128646 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 109548 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99340 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 113285 znakov, clankov s ticket info: 0
 [X] nie je nastaveny ani X_BEARER_TOKEN ani RSS_FEED_URL - tweety sa necitaju
 clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie

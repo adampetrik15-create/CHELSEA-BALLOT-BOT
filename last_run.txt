@@ -1,8 +1,8 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 108205 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 129332 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 110328 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 100152 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 113531 znakov, clankov s ticket info: 1
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107831 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 129408 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 110325 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99999 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 114205 znakov, clankov s ticket info: 1
 [web] https://www.chelseafc.com/en/news/article/womens-super-league-ticket-news-manchester-city-away-2026-27: bez 'application window'
 [X] nie je nastaveny ani X_BEARER_TOKEN ani RSS_FEED_URL - tweety sa necitaju
 clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie

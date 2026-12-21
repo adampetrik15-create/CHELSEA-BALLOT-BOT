@@ -1,7 +1,8 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 109134 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 130745 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 111685 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 101419 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 114660 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107933 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 129318 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 110372 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 100147 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 113783 znakov, clankov s ticket info: 1
+[web] https://www.chelseafc.com/en/news/article/fa-youth-cup-ticket-news-solihull-moors-at-home: bez 'application window'
 [X] nie je nastaveny ani X_BEARER_TOKEN ani RSS_FEED_URL - tweety sa necitaju
-clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie
+clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: ano

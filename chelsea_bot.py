@@ -590,6 +590,16 @@ def radar_due(state, now):
             and state.get("radar_date") != local.date().isoformat())
 
 
+def open_windows(pages, now):
+    """Okna, ktore su otvorene alebo sa pripravuju (zatvorene sa ignoruju)."""
+    windows = {}
+    for pg in pages:
+        p = pg["parsed"]
+        if (p["opens"] or p["closes"]) and not (p["closes"] and now >= p["closes"]):
+            windows.setdefault(match_key(p), pg)
+    return windows
+
+
 def radar_embeds(match, pages, now):
     local = now.astimezone(LOCAL)
     day = f"{local.day}. {local.month}. {local.year}"
@@ -602,20 +612,12 @@ def radar_embeds(match, pages, now):
     else:
         cards = [card(f"CHELSEA DAILY RADAR • {day}", "⚽  Najbližší zápas", "Zápas sa nepodarilo načítať.",
                       color=GOLD)]
-    windows = {}
-    for pg in pages:
-        p = pg["parsed"]
-        if (p["opens"] or p["closes"]) and not (p["closes"] and now >= p["closes"]):
-            windows.setdefault(match_key(p), pg)
+    windows = open_windows(pages, now)
     far = dt.datetime.max.replace(tzinfo=dt.timezone.utc)
     for pg in sorted(windows.values(), key=lambda x: x["parsed"]["closes"] or far)[:5]:
         c = window_card(pg["parsed"], now=now)
         c["fields"].append(field("📄 Zdroj", f"[Článok o lístkoch]({pg['url']})"))
         cards.append(c)
-    if not windows:
-        cards.append(card("CHELSEA BALLOT RADAR", "🎟️  Ticket application windows",
-                          "Bot nenašiel otvorené ani pripravované okno. Web sa mohol aj nepodariť prečítať, "
-                          "preto si to over na stránke klubu."))
     return finish(cards)
 
 
@@ -679,6 +681,10 @@ def main():
         to_send.append((key, match_key(p), window_embed(p, now=now, article=pg["url"])))
     for t in x_new:
         p, emb = tweet_payload(t, now)
+        if not p["opens"] and not p["closes"]:
+            seen.add("x:" + t["id"])     # komentar / novinka bez datumov -> nic neposielat
+            DIAG.append(f"[filter] preskoceny tweet {t['id']}: {t['text'][:80]!r}")
+            continue
         if p["closes"] and now >= p["closes"]:
             seen.add("x:" + t["id"])     # uz zatvorene -> nic neposielat
             continue
@@ -687,7 +693,10 @@ def main():
             continue
         to_send.append(("x:" + t["id"], match_key(p) if p["closes"] else None, emb))
 
-    radar = radar_embeds(next_match(now=now), pages, now) if radar_due(state, now) else None
+    # denny radar sa posle len ked bot nasiel otvorene/pripravovane okno (alebo ho spustis rucne cez send_radar)
+    manual = os.environ.get("SEND_RADAR", "").strip().lower() == "true"
+    radar = (radar_embeds(next_match(now=now), pages, now)
+             if radar_due(state, now) and (manual or open_windows(pages, now)) else None)
     DIAG.append(f"clankov s oknom: {len(pages)}, novych tweetov: {len(x_new)}, na odoslanie: {len(to_send)}, "
                 f"daily radar: {'ano' if radar else 'nie'}")
     for line in DIAG:

@@ -1,7 +1,8 @@
 [web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 105906 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128474 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 108836 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 98452 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 111976 znakov, clankov s ticket info: 0
-[X API] novych tweetov: 0
-clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 127942 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 108833 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 98524 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 111801 znakov, clankov s ticket info: 0
+[X API] novych tweetov: 1
+[filter] preskoceny tweet 2136008978886799784: '🔵🗓️ Today’s Events\n\n⚽️ Manchester United (H)\n\n🔴🗳️ The ballot application window '
+clankov s oknom: 0, novych tweetov: 1, na odoslanie: 0, daily radar: nie

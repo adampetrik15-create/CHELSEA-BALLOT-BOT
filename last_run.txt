@@ -1,8 +1,8 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 106331 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 127759 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 108778 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 98515 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 111999 znakov, clankov s ticket info: 1
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107946 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 129066 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 110091 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99911 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 113543 znakov, clankov s ticket info: 1
 [web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27: otvara 2026-12-29 12:00:00+00:00, zatvara 2027-01-04 12:00:00+00:00, supper Coventry, cat Cat A, body None
 [X API] novych tweetov: 0
 clankov s oknom: 1, novych tweetov: 0, na odoslanie: 0, daily radar: nie

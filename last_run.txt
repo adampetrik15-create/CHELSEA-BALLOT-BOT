@@ -1,8 +1,7 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 106103 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 127884 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 108778 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 98549 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 111846 znakov, clankov s ticket info: 0
-[X API] novych tweetov: 1
-[filter] preskoceny tweet 2137836891395223940: '🔵🗓️ Today’s Events\n\n⚽️ Sunderland (H)\n\n🟢🔄 The priority ticket exchange will open'
-clankov s oknom: 0, novych tweetov: 1, na odoslanie: 0, daily radar: nie
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 106102 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 127925 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 108836 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 98600 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 111848 znakov, clankov s ticket info: 0
+[X API] novych tweetov: 0
+clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie

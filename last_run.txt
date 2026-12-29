@@ -1,7 +1,7 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 106160 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 127738 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 108833 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 98544 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 111888 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 106103 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 127932 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 108770 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 98438 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 112144 znakov, clankov s ticket info: 0
 [X API] novych tweetov: 0
 clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie

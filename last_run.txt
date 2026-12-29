@@ -1,7 +1,8 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107416 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 129111 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 110091 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99857 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 113157 znakov, clankov s ticket info: 0
-[X API] novych tweetov: 0
-clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107718 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 129122 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 110081 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99752 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 113167 znakov, clankov s ticket info: 0
+[X API] novych tweetov: 1
+[filter] preskoceny tweet 2137871546613989694: '@MatteoR9 No, ballot results should be released on Monday 4th January at the lat'
+clankov s oknom: 0, novych tweetov: 1, na odoslanie: 0, daily radar: nie

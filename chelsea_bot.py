@@ -403,13 +403,56 @@ def article_title(page_html, url):
 
 
 def opponent_from_title(title, url):
-    m = re.search(r"ticket news:?\s*(.+?)\s+at home", title, re.I)
-    if not m:
-        m = re.search(r"ticket-news-(.+?)-at-home", url)
-        if m:
-            return m.group(1).replace("-", " ").title().replace("Afc ", "AFC ")
-        return None
-    return m.group(1).strip()
+    """Super z nadpisu alebo adresy clanku ("... ticket news: Nottingham Forest at home")."""
+    slug = url.split("?")[0].rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
+    slug = re.sub(r"\s+20\d\d\s+\d\d$", "", slug)
+    for src, from_slug in ((title or "", False), (slug, True)):
+        for seg in re.split(r"\band\b", src, flags=re.I):
+            m = re.search(r"^(.*?)\s+at\s+home\b", seg.strip(), re.I)
+            if not m:
+                continue
+            name = re.sub(r"^.*?\bnews:?\s*", "", m.group(1), flags=re.I).strip(" :-")
+            if name:
+                return name.title().replace("Afc ", "AFC ") if from_slug else name
+    return None
+
+
+# ---------- kandidatske adresy clankov podla rozpisu zapasov ----------
+CAND_TRY_HOURS = 6
+CAND_MAX_PER_RUN = 8
+CAND_PREFIX = {"Premier League": ["premier-league-ticket-news-{}-at-home-2026-27", "premier-league-ticket-news-{}-at-home"],
+               "FA Cup": ["fa-cup-ticket-news-{}-at-home"], "Carabao Cup": ["carabao-cup-ticket-news-{}-at-home"],
+               "Champions League": ["champions-league-ticket-news-{}-at-home"]}
+
+
+def _slug_variants(name):
+    alias = {"wolverhampton wanderers": "wolves", "tottenham hotspur": "tottenham", "brighton & hove albion": "brighton"}
+    base = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    out = [base] + ([alias[name.lower()]] if name.lower() in alias else [])
+    for suf in ("-united", "-city", "-hotspur", "-wanderers", "-hove-albion", "-albion", "-and-hove-albion", "-town"):
+        if base.endswith(suf):
+            out.append(base[: -len(suf)])
+    if base.startswith("afc-"):
+        out.append(base[4:])
+    return list(dict.fromkeys(out))
+
+
+def candidate_urls(now, fetch_fn=None):
+    """Adresy clankov o oknach pre najblizsie domace zapasy (ked ich zoznamy na webe nenajdu)."""
+    fetch_fn = fetch_fn or fetch
+    out = []
+    try:
+        matches = all_fixtures(fetch_fn, now)
+    except Exception as e:
+        DIAG.append(f"[kandidati] CHYBA: {type(e).__name__} {e}")
+        return out
+    home = sorted([m for m in matches if m["home"].lower().startswith("chelsea")
+                   and m["when"] < now + dt.timedelta(days=45)], key=lambda m: m["when"])[:4]
+    for m in home:
+        for pat in CAND_PREFIX.get(m["league"], []):
+            for v in _slug_variants(m["away"]):
+                out.append("https://www.chelseafc.com/en/news/article/" + pat.format(v))
+    return out
 
 
 def scan_site(state, fetch_fn=None):
@@ -429,13 +472,22 @@ def scan_site(state, fetch_fn=None):
     for u in load_extra_urls():
         if u not in urls:
             urls.append(u)
+    now_ = dt.datetime.now(dt.timezone.utc)
+    tried = {k: v for k, v in state.get("cand_tried", {}).items()
+             if now_ - dt.datetime.fromisoformat(v) < dt.timedelta(hours=CAND_TRY_HOURS)}
+    cands = [u for u in candidate_urls(now_) if u not in urls and u not in tried][:CAND_MAX_PER_RUN]
+    DIAG.append(f"[web] kandidatske adresy podla rozpisu: {len(cands)}")
     out = []
-    for u in urls[:MAX_ARTICLES]:
+    for u in urls[:MAX_ARTICLES] + cands:
         if u in closed:
             continue
+        is_cand = u in cands
         try:
             h = fetch_fn(u)
         except Exception as e:
+            if is_cand:
+                tried[u] = now_.isoformat(timespec="seconds")   # neexistuje -> skus znova az o par hodin
+                state["cand_tried"] = tried
             DIAG.append(f"[web] {u} CHYBA: {type(e).__name__} {e}")
             continue
         text = to_text(h)
@@ -444,8 +496,7 @@ def scan_site(state, fetch_fn=None):
             continue
         title = article_title(h, u)
         p = parse_window(text, dt.date.today())
-        if not p["opponent"]:
-            p["opponent"] = opponent_from_title(title, u)
+        p["opponent"] = opponent_from_title(title, u) or p["opponent"]   # nadpis/adresa su spolahlivejsie ako text
         DIAG.append(f"[web] {u}: otvara {p['opens']}, zatvara {p['closes']}, supper {p['opponent']}, "
                     f"cat {p['category']}, body {p['points']}")
         out.append({"url": u, "title": title, "parsed": p})
@@ -560,8 +611,8 @@ def tweet_payload(t, now=None):
 
 
 # ---------- daily radar ----------
-def next_match(fetch_fn=None, now=None):
-    """Najblizsi zapas zo vsetkych sutazi (neoficialne ESPN API). Vrati None, ak sa nic nenacita."""
+def all_fixtures(fetch_fn=None, now=None):
+    """Vsetky nadchadzajuce zapasy zo vsetkych sutazi (neoficialne ESPN API)."""
     fetch_fn = fetch_fn or fetch
     now = now or dt.datetime.now(dt.timezone.utc)
     found = []
@@ -577,6 +628,12 @@ def next_match(fetch_fn=None, now=None):
                               "venue": (comp.get("venue") or {}).get("fullName")})
         except Exception as e:
             DIAG.append(f"[zapasy] {code} CHYBA: {type(e).__name__} {e}")
+    return found
+
+
+def next_match(fetch_fn=None, now=None):
+    """Najblizsi zapas zo vsetkych sutazi. Vrati None, ak sa nic nenacita."""
+    found = all_fixtures(fetch_fn, now)
     return min(found, key=lambda m: m["when"]) if found else None
 
 
@@ -624,7 +681,7 @@ def radar_embeds(match, pages, now):
 # ---------- hlavny beh ----------
 def match_key(p):
     c = p["closes"]
-    return f"m:{(p.get('opponent') or '?').lower()}:{c.date().isoformat() if c else '?'}"
+    return f"m:{c.date().isoformat() if c else '?'}"
 
 
 def send(webhook, embeds):

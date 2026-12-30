@@ -1,7 +1,8 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107473 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 129063 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 110091 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99844 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 113443 znakov, clankov s ticket info: 0
-[X API] novych tweetov: 0
-clankov s oknom: 0, novych tweetov: 0, na odoslanie: 0, daily radar: nie
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 106102 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 127738 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 108778 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 98605 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 112184 znakov, clankov s ticket info: 0
+[X API] novych tweetov: 1
+[filter] preskoceny tweet 2138057420639256865: '@oozzazzoo @MatteoR9 It may still, 4 workings days after ballot closing is the l'
+clankov s oknom: 0, novych tweetov: 1, na odoslanie: 0, daily radar: nie

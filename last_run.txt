@@ -1,10 +1,15 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 108544 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 130145 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 111277 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 101019 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 114725 znakov, clankov s ticket info: 0
-[web] kandidatske adresy podla rozpisu: 3
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107532 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128830 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 109906 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99686 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 113422 znakov, clankov s ticket info: 0
+[web] kandidatske adresy podla rozpisu: 8
 [web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27: otvara 2026-12-29 12:00:00+00:00, zatvara 2027-01-04 12:00:00+00:00, supper Nottingham Forest, cat Cat A, body None
+[web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-newcastle-united-at-home-2026-27 CHYBA: OSError HTTP 404
+[web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-newcastle-at-home-2026-27 CHYBA: OSError HTTP 404
 [web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-newcastle-united-at-home: bez 'application window'
+[web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-newcastle-at-home CHYBA: OSError HTTP 404
+[web] https://www.chelseafc.com/en/news/article/fa-cup-ticket-news-manchester-at-home CHYBA: OSError HTTP 404
+[web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-sunderland-at-home-2026-27 CHYBA: OSError HTTP 404
 [X API] novych tweetov: 0
 clankov s oknom: 1, novych tweetov: 0, na odoslanie: 0, daily radar: nie

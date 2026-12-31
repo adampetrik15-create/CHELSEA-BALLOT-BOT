@@ -1,7 +1,7 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107012 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128974 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107090 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128840 znakov, clankov s ticket info: 0
 [web] https://www.chelseafc.com/en/ticket-information-for-all-games: 109906 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99700 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99659 znakov, clankov s ticket info: 0
 [web] https://www.chelseafc.com/en/news: 112915 znakov, clankov s ticket info: 1
 [web] kandidatske adresy podla rozpisu: 3
 [web] https://www.chelseafc.com/en/news/article/womens-super-league-ticket-news-tottenham-away-2026-27: bez 'application window'

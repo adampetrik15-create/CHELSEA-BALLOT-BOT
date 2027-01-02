@@ -1,8 +1,8 @@
-[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107193 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128879 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 109894 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99578 znakov, clankov s ticket info: 0
-[web] https://www.chelseafc.com/en/news: 112780 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/all-on-sale-dates-men--: 107011 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/tickets/mens-tickets: 128856 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/ticket-information-for-all-games: 109896 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news/latest-news/all/all/news-type_Tickets: 99712 znakov, clankov s ticket info: 0
+[web] https://www.chelseafc.com/en/news: 112937 znakov, clankov s ticket info: 0
 [web] kandidatske adresy podla rozpisu: 3
 [web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27: otvara 2026-12-29 12:00:00+00:00, zatvara 2027-01-04 12:00:00+00:00, supper Nottingham Forest, cat Cat A, body None
 [web] https://www.chelseafc.com/en/news/article/premier-league-ticket-news-newcastle-united-at-home: bez 'application window'
